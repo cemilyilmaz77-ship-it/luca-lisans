@@ -2,6 +2,6 @@
   "kemal": {
     "aktif": true,
     "paketler": ["00menu"],
-    "cihazlar": ["BURAYA_KEMAL_CIHAZ_KODU"]
+    "cihazlar": ["8c8f04d8fec0e886"]
   }
 }
